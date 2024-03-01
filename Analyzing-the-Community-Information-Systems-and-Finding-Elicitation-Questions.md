@@ -2,7 +2,7 @@
 
 ## HiNative
 - Users ask language and cultural questions, receive answers from native speakers.
-- Topics include language translation, pronunciation, cultural insights.
+- Topics include language translation, pronunciation, cualtural insights.
 - Community-based system for language learners and enthusiasts.
 - Offers language-specific sub-communities for different languages.
 - Users can search for specific language-related topics or questions.
